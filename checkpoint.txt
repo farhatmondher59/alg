@@ -1,0 +1,33 @@
+Algorithm Sentence_Analysis
+    
+    var ch as Character
+    var nbChar, nbWord, nbVowel as Integer
+    var previousChar as Character
+
+    nbChar <- 0
+    nbWord <- 1        
+    nbVowel <- 0
+    previousChar <- ' '
+
+    Write("Enter a sentence ending with a point:")
+    
+    Read(ch)
+    While ch <> '.' Do
+        nbChar <- nbChar + 1
+
+        If ch = ' ' Then
+            nbWord <- nbWord + 1
+        EndIf
+
+        If ch = 'a' Or ch = 'e' Or ch = 'i' Or ch = 'o' Or ch = 'u' Or
+           ch = 'A' Or ch = 'E' Or ch = 'I' Or ch = 'O' Or ch = 'U' Then
+            nbVowel <- nbVowel + 1
+        EndIf
+
+        Read(ch)
+    EndWhile
+
+    Write("Length of the sentence: ", nbChar)
+    Write("Number of words: ", nbWord)
+    Write("Number of vowels: ", nbVowel)
+EndAlgorithm
